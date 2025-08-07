@@ -1,0 +1,91 @@
+/* Container holding all the crypto cards */
+.crypto-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 20px;
+    padding: 0 1rem;
+  }
+  
+
+  h2{
+margin-left: 140px;
+
+  }
+  /* Each individual coin card */
+  .crypto-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    background: #f9f9f9;
+    transition: transform 0.2s ease-in-out;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  .crypto-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .crypto-card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+  }
+  
+  /* Coin name */
+  .crypto-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+  }
+  
+  /* Price and other info */
+  .crypto-card p {
+    font-size: 16px;
+    margin: 4px 0;
+  }
+  
+  /* Search input */
+  .search-input {
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 16px;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Currency select dropdown */
+  .currency-select {
+    width: 100%;
+    max-width: 200px;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 16px;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Loading spinner style (optional) */
+  .loading {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+  }
+
+  
+  
+  /* Responsive text adjustments for mobile */
+  @media screen and (max-width: 600px) {
+    .crypto-card h3 {
+      font-size: 16px;
+    }
+  
+    .crypto-card p {
+      font-size: 14px;
+    }
+  }
+  
